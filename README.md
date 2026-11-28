@@ -1,0 +1,1 @@
+# SIC26-Analisis-de-inseguridad-por-provincias-en-Ecuador
