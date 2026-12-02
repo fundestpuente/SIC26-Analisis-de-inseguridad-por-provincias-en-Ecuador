@@ -1,0 +1,72 @@
+codigo_canton,canton,provincia,homicidios,anio,poblacion,tasa_homicidios
+1210,Buena Fe,Los Ríos,173,2025,83670,206.8
+0907,Durán,Guayas,536,2025,332968,161.0
+1201,Babahoyo,Los Ríos,297,2025,193677,153.3
+0911,Naranjal,Guayas,142,2025,92986,152.7
+0707,Huaquillas,El Oro,87,2025,59997,145.0
+0706,El Guabo,El Oro,87,2025,63789,136.4
+1308,Manta,Manabí,397,2025,291322,136.3
+0701,Machala,El Oro,436,2025,324062,134.5
+0921,Playas,Guayas,88,2025,66818,131.7
+0904,Balzar,Guayas,74,2025,62813,117.8
+1314,Sucre,Manabí,77,2025,68301,112.7
+0801,Esmeraldas,Esmeraldas,258,2025,232221,111.1
+0712,Santa Rosa,El Oro,94,2025,85112,110.4
+0908,El Empalme,Guayas,96,2025,87521,109.7
+2104,Shushufindi,Sucumbíos,57,2025,52747,108.1
+1301,Portoviejo,Manabí,340,2025,345349,98.5
+2201,Francisco De Orellana,Orellana,98,2025,101643,96.4
+1208,Vinces,Los Ríos,83,2025,86908,95.5
+0709,Pasaje,El Oro,83,2025,87122,95.3
+0920,San Jacinto De Yaguachi,Guayas,74,2025,78831,93.9
+1309,Montecristi,Manabí,94,2025,108345,86.8
+0901,Guayaquil,Guayas,2549,2025,2982756,85.5
+1207,Ventanas,Los Ríos,65,2025,79831,81.4
+1205,Quevedo,Los Ríos,164,2025,227098,72.2
+2402,La Libertad,Santa Elena,80,2025,118743,67.4
+0919,Salitre,Guayas,44,2025,65565,67.1
+0304,La Troncal,Cañar,42,2025,68127,61.6
+1317,Pedernales,Manabí,48,2025,80838,59.4
+1211,Valencia,Los Ríos,32,2025,56350,56.8
+2403,Salinas,Santa Elena,49,2025,90188,54.3
+1313,Santa Ana,Manabí,28,2025,53941,51.9
+2203,La Joya De Los Sachas,Orellana,29,2025,56383,51.4
+2401,Santa Elena,Santa Elena,99,2025,198016,50.0
+1306,Jipijapa,Manabí,37,2025,82465,44.9
+2101,Lago Agrio,Sucumbíos,48,2025,107841,44.5
+0906,Daule,Guayas,108,2025,246208,43.9
+0806,Atacames,Esmeraldas,22,2025,55990,39.3
+0916,Samborondón,Guayas,41,2025,109253,37.5
+1303,Chone,Manabí,45,2025,136807,32.9
+2301,Santo Domingo,Santo Domingo de los Tsáchilas,145,2025,471217,30.8
+0805,San Lorenzo,Esmeraldas,17,2025,55584,30.6
+0802,Eloy Alfaro,Esmeraldas,15,2025,52040,28.8
+2302,La Concordia,Santo Domingo de los Tsáchilas,16,2025,57292,27.9
+1304,El Carmen,Manabí,37,2025,132569,27.9
+0804,Quinindé,Esmeraldas,36,2025,134131,26.8
+0909,El Triunfo,Guayas,16,2025,65252,24.5
+0914,Pedro Carbo,Guayas,13,2025,56925,22.8
+0910,Milagro,Guayas,49,2025,217302,22.5
+1501,Tena,Napo,17,2025,86688,19.6
+1601,Pastaza,Pastaza,15,2025,89381,16.8
+0502,La Maná,Cotopaxi,9,2025,57972,15.5
+1001,Ibarra,Imbabura,35,2025,230846,15.2
+1101,Loja,Loja,34,2025,258514,13.2
+0301,Azogues,Cañar,10,2025,77819,12.9
+1801,Ambato,Tungurahua,40,2025,383053,10.4
+1401,Morona,Morona Santiago,6,2025,59992,10.0
+1701,Quito,Pichincha,269,2025,2856667,9.4
+1807,San Pedro De Pelileo,Tungurahua,6,2025,66129,9.1
+1003,Cotacachi,Imbabura,5,2025,56779,8.8
+1702,Cayambe,Pichincha,10,2025,113328,8.8
+0401,Tulcán,Carchi,8,2025,95087,8.4
+1703,Mejía,Pichincha,9,2025,108478,8.3
+0501,Latacunga,Cotopaxi,18,2025,230875,7.8
+0303,Cañar,Cañar,4,2025,52160,7.7
+1705,Rumiñahui,Pichincha,7,2025,114467,6.1
+0505,Salcedo,Cotopaxi,4,2025,70344,5.7
+0101,Cuenca,Azuay,22,2025,624053,3.5
+1004,Otavalo,Imbabura,4,2025,121046,3.3
+0601,Riobamba,Chimborazo,9,2025,272762,3.3
+0201,Guaranda,Bolívar,3,2025,100355,3.0
+1002,Antonio Ante,Imbabura,1,2025,56725,1.8
