@@ -173,7 +173,13 @@ def mapa_indice(indice, franjas, ruta_geojson):
         feat["properties"]["franja_segura"] = segura
         feat["properties"]["franja_riesgosa"] = riesgosa
 
-    mapa = folium.Map(location=[-1.6, -78.5], zoom_start=7, tiles="OpenStreetMap")
+    # Fondo gris claro de Esri: funciona al abrir el HTML desde el disco (file://).
+    # Los mosaicos de OpenStreetMap responden 403 sin cabecera Referer, y los de CARTO piden API key.
+    mapa = folium.Map(
+        location=[-1.6, -78.5], zoom_start=7,
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ",
+    )
     datos = indice.reset_index()[["provincia", "IIP"]]
     folium.Choropleth(
         geo_data=geo, data=datos, columns=["provincia", "IIP"], key_on="feature.properties.provincia",
