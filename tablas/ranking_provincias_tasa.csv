@@ -1,0 +1,25 @@
+puesto,provincia,homicidios,poblacion,tasa_homicidios
+1,Los Ríos,1275.0,978487,130.3
+2,El Oro,823.0,753036,109.3
+3,Guayas,4114.0,4788157,85.9
+4,Manabí,1268.0,1715057,73.9
+5,Orellana,129.0,196020,65.8
+6,Esmeraldas,365.0,605377,60.3
+7,Santa Elena,228.0,406947,56.0
+8,Sucumbíos,111.0,204121,54.4
+9,Santo Domingo de los Tsáchilas,161.0,528509,30.5
+10,Cañar,62.0,237460,26.1
+11,Zamora Chinchipe,25.0,118936,21.0
+12,Bolívar,37.0,204351,18.1
+13,Pastaza,20.0,120932,16.5
+14,Napo,19.0,140498,13.5
+15,Tungurahua,58.0,581842,10.0
+16,Pichincha,320.0,3294478,9.7
+17,Morona Santiago,20.0,209875,9.5
+18,Imbabura,47.0,498140,9.4
+19,Loja,43.0,498457,8.6
+20,Cotopaxi,41.0,493382,8.3
+21,Carchi,13.0,177020,7.3
+22,Azuay,39.0,834958,4.7
+23,Chimborazo,19.0,487355,3.9
+24,Galápagos,0.0,30265,0.0
