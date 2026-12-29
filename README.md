@@ -12,7 +12,7 @@ Análisis estadístico y visualización de datos delictivos mediante Python.
 
 - Jean Carlos Párraga Cevallos
 - Ayrton Jarrín
-
+- Bryam George Martinez Alava
 
 ---
 
